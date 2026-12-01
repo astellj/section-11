@@ -1,38 +1,10 @@
 {
-  "generated_at": "2026-11-30T13:06:56.613220",
+  "generated_at": "2026-12-01T03:52:48.103909",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i210601859",
-      "date": "2026-11-16",
-      "type": "EBikeRide",
-      "name": "E-Bike Ride",
-      "interval_summary": [
-        "1x 31m59s 78bpm",
-        "1x 4s 88bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "1919s@78bpm",
-          "duration_secs": 1919,
-          "avg_hr": 78,
-          "max_hr": 122,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "4s@88bpm",
-          "duration_secs": 4,
-          "avg_hr": 88,
-          "max_hr": 89,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i214702839",
       "date": "2026-11-25",
@@ -51,6 +23,44 @@
           "zone": 2,
           "training_load": 34.568966,
           "decoupling": 1.9199622
+        }
+      ]
+    },
+    {
+      "activity_id": "i216628885",
+      "date": "2026-11-30",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy",
+      "interval_summary": [
+        "1x 24m45s 127w",
+        "1x 10m19s 93w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1485s@127w83rpm",
+          "duration_secs": 1485,
+          "avg_power": 127,
+          "max_power": 202,
+          "avg_hr": 143,
+          "max_hr": 160,
+          "avg_cadence": 82.517586,
+          "zone": 1,
+          "training_load": 10.234118,
+          "decoupling": -12.919397
+        },
+        {
+          "type": "WORK",
+          "label": "619s@93w82rpm",
+          "duration_secs": 619,
+          "avg_power": 93,
+          "max_power": 219,
+          "avg_hr": 134,
+          "max_hr": 146,
+          "avg_cadence": 81.93215,
+          "zone": 1,
+          "training_load": 2.5311332,
+          "decoupling": 15.943268
         }
       ]
     }
