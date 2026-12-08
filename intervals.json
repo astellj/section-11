@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:03:36.258517",
+  "generated_at": "2026-12-08T05:02:59.385954",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -61,6 +61,27 @@
           "zone": 1,
           "training_load": 2.5311332,
           "decoupling": 15.943268
+        }
+      ]
+    },
+    {
+      "activity_id": "i219671223",
+      "date": "2026-12-07",
+      "type": "VirtualRide",
+      "name": "Zwift - Endurance",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3612,
+          "avg_power": 129,
+          "max_power": 289,
+          "avg_hr": 137,
+          "max_hr": 158,
+          "avg_cadence": 87.09607,
+          "zone": 1,
+          "training_load": 27.916838,
+          "decoupling": 2.5991874
         }
       ]
     }
