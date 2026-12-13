@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:12:55.250089",
+  "generated_at": "2026-12-13T23:52:08.703641",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -187,6 +187,151 @@
           "zone": 1,
           "training_load": 54.669685,
           "decoupling": 3.9703736
+        }
+      ]
+    },
+    {
+      "activity_id": "i222085344",
+      "date": "2026-12-13",
+      "type": "VirtualRide",
+      "name": "Zwift - Sweet Spot (3x10 @ 85%)",
+      "interval_summary": [
+        "1x 15m9s 109w",
+        "3x 10m 205w",
+        "4x 5m 115w",
+        "1x 5m 148w",
+        "1x 6s 47w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "909s@109w88rpm",
+          "duration_secs": 909,
+          "avg_power": 109,
+          "max_power": 209,
+          "avg_hr": 120,
+          "max_hr": 148,
+          "avg_cadence": 87.736145,
+          "zone": 1,
+          "training_load": 5.206365,
+          "decoupling": -17.801006
+        },
+        {
+          "type": "WORK",
+          "label": "600s@205w98rpm",
+          "duration_secs": 601,
+          "avg_power": 209,
+          "max_power": 251,
+          "avg_hr": 171,
+          "max_hr": 178,
+          "avg_cadence": 104.13311,
+          "zone": 3,
+          "training_load": 11.3735895,
+          "decoupling": 4.249916
+        },
+        {
+          "type": "WORK",
+          "label": "300s@115w87rpm",
+          "duration_secs": 300,
+          "avg_power": 120,
+          "max_power": 252,
+          "avg_hr": 148,
+          "max_hr": 176,
+          "avg_cadence": 86.44,
+          "zone": 1,
+          "training_load": 2.1165333,
+          "decoupling": -19.307402
+        },
+        {
+          "type": "WORK",
+          "label": "600s@205w98rpm",
+          "duration_secs": 600,
+          "avg_power": 203,
+          "max_power": 280,
+          "avg_hr": 170,
+          "max_hr": 176,
+          "avg_cadence": 95.185,
+          "zone": 3,
+          "training_load": 10.81533,
+          "decoupling": 2.907104
+        },
+        {
+          "type": "WORK",
+          "label": "300s@115w87rpm",
+          "duration_secs": 300,
+          "avg_power": 113,
+          "max_power": 284,
+          "avg_hr": 146,
+          "max_hr": 174,
+          "avg_cadence": 86.37334,
+          "zone": 1,
+          "training_load": 1.92127,
+          "decoupling": -10.17418
+        },
+        {
+          "type": "WORK",
+          "label": "600s@205w98rpm",
+          "duration_secs": 600,
+          "avg_power": 202,
+          "max_power": 346,
+          "avg_hr": 168,
+          "max_hr": 175,
+          "avg_cadence": 95.721664,
+          "zone": 3,
+          "training_load": 10.709037,
+          "decoupling": 2.7870967
+        },
+        {
+          "type": "WORK",
+          "label": "300s@115w87rpm",
+          "duration_secs": 300,
+          "avg_power": 117,
+          "max_power": 217,
+          "avg_hr": 142,
+          "max_hr": 172,
+          "avg_cadence": 86.58,
+          "zone": 1,
+          "training_load": 2.0503957,
+          "decoupling": -15.548901
+        },
+        {
+          "type": "WORK",
+          "label": "300s@148w88rpm",
+          "duration_secs": 300,
+          "avg_power": 148,
+          "max_power": 249,
+          "avg_hr": 148,
+          "max_hr": 158,
+          "avg_cadence": 88.0,
+          "zone": 2,
+          "training_load": 2.835648,
+          "decoupling": 0.10875405
+        },
+        {
+          "type": "WORK",
+          "label": "300s@115w87rpm",
+          "duration_secs": 300,
+          "avg_power": 109,
+          "max_power": 184,
+          "avg_hr": 137,
+          "max_hr": 152,
+          "avg_cadence": 87.90667,
+          "zone": 1,
+          "training_load": 1.735455,
+          "decoupling": 17.131285
+        },
+        {
+          "type": "WORK",
+          "label": "6s@47w47rpm",
+          "duration_secs": 6,
+          "avg_power": 47,
+          "max_power": 95,
+          "avg_hr": 124,
+          "max_hr": 124,
+          "avg_cadence": 47.0,
+          "zone": 1,
+          "training_load": 0.011349679,
+          "decoupling": 100.0
         }
       ]
     }
