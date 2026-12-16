@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:54:00.899562",
+  "generated_at": "2026-12-16T22:56:27.318595",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -294,6 +294,27 @@
           "zone": 1,
           "training_load": 0.011349679,
           "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i223692744",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "Zwift - Easy",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2640,
+          "avg_power": 118,
+          "max_power": 243,
+          "avg_hr": 132,
+          "max_hr": 152,
+          "avg_cadence": 84.34244,
+          "zone": 1,
+          "training_load": 21.168356,
+          "decoupling": 10.177677
         }
       ]
     }
