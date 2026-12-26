@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:44:51.753516",
+  "generated_at": "2026-12-26T19:07:47.423277",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -276,6 +276,68 @@
           "zone": 1,
           "training_load": 1.6959687,
           "decoupling": 12.9387245
+        }
+      ]
+    },
+    {
+      "activity_id": "i228046315",
+      "date": "2026-12-26",
+      "type": "VirtualRide",
+      "name": "Zwift - Endurance",
+      "interval_summary": [
+        "1x 15m2s 113w",
+        "1x 1h37m 142w",
+        "1x 10m1s 129w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "902s@113w87rpm",
+          "duration_secs": 902,
+          "avg_power": 113,
+          "max_power": 205,
+          "avg_hr": 124,
+          "max_hr": 143,
+          "avg_cadence": 86.8714,
+          "zone": 1,
+          "training_load": 6.6597047,
+          "decoupling": -13.653396
+        },
+        {
+          "type": "WORK",
+          "label": "5827s@142w86rpm",
+          "duration_secs": 5827,
+          "avg_power": 142,
+          "max_power": 277,
+          "avg_hr": 142,
+          "max_hr": 160,
+          "avg_cadence": 86.23245,
+          "zone": 2,
+          "training_load": 63.93328,
+          "decoupling": -0.3289543
+        },
+        {
+          "type": "WORK",
+          "label": "601s@129w86rpm",
+          "duration_secs": 601,
+          "avg_power": 129,
+          "max_power": 236,
+          "avg_hr": 137,
+          "max_hr": 150,
+          "avg_cadence": 85.65391,
+          "zone": 2,
+          "training_load": 5.745857,
+          "decoupling": 12.447062
+        },
+        {
+          "type": "WORK",
+          "duration_secs": 8,
+          "avg_hr": 123,
+          "max_hr": 129,
+          "avg_cadence": 10.625,
+          "zone": 1,
+          "training_load": 0.015857339,
+          "decoupling": "NaN"
         }
       ]
     }
